@@ -7,3 +7,14 @@ Hay un buen tutorial que explica esto
 
 - [Cómo agregar repositorios de otros](https://youtu.be/i4BPbfvk8vg)
 
+
+- Git es un protocolo, lenguaje, sistema.
+- GitHub es el servicio que da espacio con base en Git
+- Comit es modificar.
+- push es subirlo a github
+- fork es tomar el proyecto de otro en un momento dado e independizarlo. Ahora va a estar desvinculado del anteior y no colaboramos con ese. Si le ejecutamos un _"pull request"_ podemos solicitarle que consideres nuestro aporte y que lo agregue a su proyecto de origen.
+- Rama es dentro del mismo repositorio.
+> Conviene hacer una rama por cada colaborador que está haciendo una tarea.
+- cuando esa rama está terminada se puede pedirun _"pull request"- para incorporarla a la rama central
+
+

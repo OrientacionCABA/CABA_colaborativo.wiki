@@ -17,4 +17,4 @@ Hay un buen tutorial que explica esto
 > Conviene hacer una rama por cada colaborador que está haciendo una tarea.
 - cuando esa rama está terminada se puede pedirun _"pull request"- para incorporarla a la rama central
 
-
+[ver ](https://github.com/marquein/Web_QGis/blob/971b9576462c3ba6211987d6ff13efdce0a81f54/index.md)

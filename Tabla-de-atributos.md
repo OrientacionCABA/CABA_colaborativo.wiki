@@ -10,6 +10,5 @@
 ___
 # Observaciones
 
-* Establecer el tipo de campo y sus parámetros: texto, número, fecha, etc. Cantidad de caracteres, decimales.
-* que vamos a colocar en cada campo.
-* No se si la cantidad de los caracteres afecta el tamaño del archivo aunque estén vacíos.
+* Se escribe dentro del campo en formato título (con la primera letra emn mayúscula).
+* Eventualmente para lo que se necesite se agregan más campos detrás.

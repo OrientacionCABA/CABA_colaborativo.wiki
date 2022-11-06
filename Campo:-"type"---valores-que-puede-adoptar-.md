@@ -1,3 +1,4 @@
+# Valores que puede tener el campo "type":
 1. camp
 2. ref
 3. agua

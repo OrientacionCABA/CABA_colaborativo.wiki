@@ -1,11 +1,12 @@
 # ¿Qué campos debo tener?
 
-1. fid - autocompletar-
-2. name - texto 50-
-3. description - texto 200-
-4. elev -numer entero, real- 
-5. type -texto 50-
-6. source - texto 200-  
+1. name - texto 50-
+2. type -texto 50-
+3. elev -numer entero, real-
+4. description - texto 200-
+5. source - texto 200-
+6. fid - autocompletar-
+
 ___
 # Observaciones
 

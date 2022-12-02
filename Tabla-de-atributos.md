@@ -2,7 +2,7 @@
 
 1. name - texto 100-
 2. type -texto 50-
-3. elev -numer entero, real/ también puede ser texto ya que no se efectúan cálculos matemáticos con este valor-
+3. elev -numer entero/ también puede ser texto ya que no se efectúan cálculos matemáticos con este valor-
 4. description - texto 200-
 5. source - texto 200-
 6. fid - autocompletar-. En los gpkg lo agrega automáticamente.

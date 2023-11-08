@@ -3,9 +3,9 @@
 Dado que somos montañistas y no programadores, vamos a tomarnos con calma esto y enfocarnos en que herramientas nos sirven.
 Hay un buen tutorial que explica esto 
 
-- [Un pantallazo de que es GitHub](https://youtu.be/ANF1X42_ae4)
+- [Un pantallazo de que es GitHub](https://youtu.be/ANF1X42_ae4) Video explicativo que tomé de youtube.
 
-- [Cómo agregar repositorios de otros](https://youtu.be/i4BPbfvk8vg)
+- [Cómo agregar repositorios de otros](https://youtu.be/i4BPbfvk8vg) Más video explicativo.
 
 
 - Git es un protocolo, lenguaje, sistema.

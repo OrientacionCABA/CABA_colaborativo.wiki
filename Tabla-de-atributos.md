@@ -1,7 +1,7 @@
 # ¿Qué campos debo tener?
 
-1. name - texto 100-
-2. type -texto 50-
+1. nam - texto 100-
+2. icon -texto 50-
 3. elev -numer entero/ también puede ser texto ya que no se efectúan cálculos matemáticos con este valor-
 4. description - texto 200-
 5. source - texto 200-
@@ -9,7 +9,7 @@
 7. Agregar cualquier otro campo como ser x e y, x_lat, y_lat, etc
 
 ___
-# Type
+# icon
 Diferentes tipos:
 - sendas
 - agua
